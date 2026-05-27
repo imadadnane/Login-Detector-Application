@@ -2,11 +2,11 @@
 
 Welcome to the **Login-Detector-Application** repository! This project implements a comprehensive security analytics tool designed to monitor, analyze, and detect anomalous login behaviors using data generation, machine learning, and interactive visualizations.
 
-## 📌 Overview
+## Overview
 
 The Login Detector Application simulates a security environment where user login activities are constantly monitored. It utilizes a robust Python backend to generate synthetic login data, classify behaviors using decision trees, and visualize the risk levels associated with different users. This project is ideal for understanding behavioral analytics and foundational cybersecurity detection mechanisms.
 
-## 🚀 Key Features
+## Key Features
 
 - **Data Generation (`generate_data.py`)**: Automatically generates realistic synthetic login datasets, injecting various parameters such as location, time, and login success/failure rates.
 - **Security Dashboard (`security_dashboard.py`)**: The core analytical engine that processes the generated data, evaluates risk scores, and detects anomalous patterns indicative of unauthorized access attempts.
@@ -14,7 +14,7 @@ The Login Detector Application simulates a security environment where user login
 - **Machine Learning**: Incorporates decision tree classifications (`viz_tree_classification.png`) to categorize login attempts based on historical patterns and risk indicators.
 - **Standalone Executables**: The repository includes pre-compiled executables (`detector.exe`, `generate_data.exe`, `security_dashboard.exe`) for easy deployment on Windows environments without requiring a local Python setup.
 
-## 📁 Repository Structure
+## Repository Structure
 
 - `src/` & `include/`: Source code directories for the application's components.
 - `*.py`: The core Python scripts handling data generation, visualization, and the dashboard.
@@ -23,7 +23,7 @@ The Login Detector Application simulates a security environment where user login
 - `*.png`: Rendered visualizations depicting risk charts, classification trees, and performance metrics.
 - `Report/`: Directory intended for project documentation and analysis reports.
 
-## 🛠️ Usage
+## Usage
 
 ### Running via Python
 Ensure you have the necessary dependencies installed (e.g., `pandas`, `matplotlib`, `scikit-learn` if applicable).
