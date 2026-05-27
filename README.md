@@ -1,73 +1,35 @@
-# MALICIOUS LOGIN DETECTOR
+# Login Detector Application
 
-Semester Project - Algorithms & Data Structures
+Welcome to the **Login-Detector-Application** repository! This project implements a comprehensive security analytics tool designed to monitor, analyze, and detect anomalous login behaviors using data generation, machine learning, and interactive visualizations.
 
-## Project Structure
+## 📌 Overview
 
-```
-login_detector/
-├── include/                    # Header files
-│   ├── common_types.h          # Shared data structures
-│   ├── module1_storage.h       # Arrays & Linked Lists
-│   ├── module2_stack.h         # Stack operations
-│   ├── module3_queue.h         # Queue operations
-│   ├── module4_search.h        # Search algorithms
-│   ├── module5_sorting.h       # Sorting algorithms
-│   ├── module6_tree.h          # Tree operations
-│   ├── module7_graph.h         # Graph operations
-│   ├── data_loader.h           # I/O operations
-│   └── utils.h                 # Utility functions
-├── src/                        # Implementation files
-│   ├── main.c                  # Main program
-│   ├── module1_storage.c       # Module 1 implementation
-│   ├── module2_stack.c         # Module 2 implementation
-│   ├── module3_queue.c         # Module 3 implementation
-│   ├── module4_search.c        # Module 4 implementation
-│   ├── module5_sorting.c       # Module 5 implementation
-│   ├── module6_tree.c          # Module 6 implementation
-│   ├── module7_graph.c         # Module 7 implementation
-│   ├── data_loader.c           # I/O implementation
-│   └── utils.c                 # Utility implementation
-├── obj/                        # Compiled object files (generated)
-├── bin/                        # Executable (generated)
-├── data/                       # Input data
-│   └── data.csv                # Sample login data
-├── Makefile                    # Build configuration
-└── README.md                   # This file
-```
+The Login Detector Application simulates a security environment where user login activities are constantly monitored. It utilizes a robust Python backend to generate synthetic login data, classify behaviors using decision trees, and visualize the risk levels associated with different users. This project is ideal for understanding behavioral analytics and foundational cybersecurity detection mechanisms.
 
-## Building the Project
+## 🚀 Key Features
 
-```bash
-# Build the project
-make
+- **Data Generation (`generate_data.py`)**: Automatically generates realistic synthetic login datasets, injecting various parameters such as location, time, and login success/failure rates.
+- **Security Dashboard (`security_dashboard.py`)**: The core analytical engine that processes the generated data, evaluates risk scores, and detects anomalous patterns indicative of unauthorized access attempts.
+- **Visualizations (`create_visualizations.py`)**: Leverages Python data visualization libraries to generate charts and graphs (e.g., `viz_user_risk_chart.png`, `viz_category_distribution.png`), providing a clear operational picture of the network's security posture.
+- **Machine Learning**: Incorporates decision tree classifications (`viz_tree_classification.png`) to categorize login attempts based on historical patterns and risk indicators.
+- **Standalone Executables**: The repository includes pre-compiled executables (`detector.exe`, `generate_data.exe`, `security_dashboard.exe`) for easy deployment on Windows environments without requiring a local Python setup.
 
-# Run the program
-make run
+## 📁 Repository Structure
 
-# Clean build files
-make clean
-```
+- `src/` & `include/`: Source code directories for the application's components.
+- `*.py`: The core Python scripts handling data generation, visualization, and the dashboard.
+- `*.exe`: Standalone compiled binaries for Windows.
+- `*.csv`: Output data files containing generated data, graph edges/nodes, and performance statistics.
+- `*.png`: Rendered visualizations depicting risk charts, classification trees, and performance metrics.
+- `Report/`: Directory intended for project documentation and analysis reports.
 
-## Modules Overview
+## 🛠️ Usage
 
-1. **Module 1 - Storage**: Arrays & Linked Lists for storing login attempts
-2. **Module 2 - Stack**: Track consecutive login failures
-3. **Module 3 - Queue**: Process login requests (FIFO & Priority)
-4. **Module 4 - Search**: Linear & Binary search for IP blacklist
-5. **Module 5 - Sorting**: Compare sorting algorithms (Bubble, Insertion, Quick, Merge)
-6. **Module 6 - Tree**: Classification tree for attack detection
-7. **Module 7 - Graph**: Network analysis of attack patterns (DFS/BFS)
+### Running via Python
+Ensure you have the necessary dependencies installed (e.g., `pandas`, `matplotlib`, `scikit-learn` if applicable).
+1. Generate data: `python generate_data.py`
+2. Run the dashboard: `python security_dashboard.py`
+3. Generate Visualizations: `python create_visualizations.py`
 
-## Data Format
-
-The `data.csv` file should be in the format:
-```
-timestamp,username,status,ip_address
-```
-
-Example:
-```
-1,alice,SUCCESS,192.168.1.1
-2,bob,FAILED,192.168.1.2
-```
+### Running Executables (Windows)
+Simply double-click the respective `.exe` files to run the data generator, the detector, or the security dashboard directly.
